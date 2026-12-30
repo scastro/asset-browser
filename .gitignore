@@ -1,0 +1,6 @@
+.godot/
+*.translation
+build/
+log.txt
+tests/out/
+local.bat
